@@ -1,35 +1,39 @@
 #### Course Details
   
-* __Instructor:__ [Siddhartha Gadgil](https://math.iisc.ac.in/~gadgil)
+* __Instructor:__ [Siddhartha Gadgil](https://math.iisc.ac.in/~gadgil) and Aalok Thakkar
 * __E-mail:__ _siddhartha.gadgil@gmail.com_
 * __Office:__ N-15, Department of Mathematics, IISc.
-* __Timing:__ Wednesday, Friday 8:30-10:00 am
-* __Venue:__ LH-3 (ground floor), Department of Mathematics, IISc.
-* __First meeting:__ Friday, January 3, 2025.
-
-#### Midterm Examination
-
-* __Date:__ Wednesday, Febraury 26, 2025.
-* __Timing:__ 8:45 am to 9:45 am
-* __Venue:__ LH-3, Department of Mathematics, IISc.
-* __Syllabus:__ Material covered in lectures before the midterm.
+* __Timing:__ Tuesday, Thursday 10:00  --- 11:30 am
+* __Venue:__ TBA, Department of Mathematics, IISc.
+* __First meeting:__ Friday, January 5, 2027.
 
 #### Projects
 
-A core component of the course is the project. This can be done individually or in groups. However, while a project is "owned" by a group or individual, collaborative live-coding will be done in lectures on projects with everyone contributing. Indeed, many concepts will be explained and illustrates through code relevant to the projects.
+A core component of the course is the project. This can be done individually or in groups. The guidelines for the project have been made to allow (even encourage) the use of AI assistance.
 
-The projects will be Lean code which can be either implementations of algorithms with proofs in Lean or formalizations of mathematical results in Lean.  There is considerable flexibility in the choice of projects. However, the topic of the project must be chosen to be useful to the Lean ecosystem, so should avoid dulicating existing code. Further, all code must be properly documented. To help choose, I have compiled some [suggested projects](./projects/index.html).
+The choice of projects is flexible, but choose carefully a project that is of value (in a broad sense), uses Lean formalization in a serious way. The evaluation of the project is based on the following:
 
-When starting the project, the goal should be clearly stated after discussion with the course instructor. In case a project is ambitious, an intermediate step can be defined as the target goal with a stretch goal going beyond this. Failing to meet the target will mean a reduction in grade, as will incomplete or unclear documentation.
+* __Value:__ This is interpreted in a broad sense, ranging from applications such as scheduling courses to advancing knowledge. However, purely being impressive in a superficial way does not count as value.
+* __Role of Formalization:__ The project should use formalization in Lean in a meaningful way, not merely for bookkeeping. For instances proofs with quantification need form, as are theorems proved to ensure correctness of definitions.
+* __Design:__ The code should be well designed: from the perspective of a user, to make it easy to check correctness, to be extensible, to be easy to maintain etc.
+* __Execution:__ The project should be complete and well documented.
+* __Understanding:__ While you are free to discuss all of the above with AI, you must understand the value, role of formalization and the design fully, and also the core components of the execution.
+
+Write your code fully in Lean. Lean now even has an http server so can be used as a programming language. The project should include:
+
+* A public repository on Github (or equivalent).
+* A website explaining all the above.
+* A two page note explaining briefly the value, role of formalization and design.
+
+In this era where generating a large amount of content is easy, it is distilling to the essence that becomes an important skill. The two-page note is meant to ensure you have acquired this skill.
 
 #### Grading
 
 Course grades will be based on labs, a midterm examination, and the final project. The weights are as follows:
 
-* __Lab assignments:__ 20%; these will be regularly assigned.
-* __Midterm Examination:__ 30%.
+* __Lab assignments:__ 10%; these will be regularly assigned.
+* __Midterm Examination:__ 40%.
 * __Final Project:__ 50%; this will be due on the date of the final examination.
-
 
 ##### Setting up Lean 4 and Repository
 
@@ -37,7 +41,7 @@ For details on setting up Lean 4 and repositories for assignments and projects, 
 
 ##### Zulip chat
 
-As with Lean we will use a [Zulip server](https://automathind.zulipchat.com/login/) for discussions. You can  also post on the stream by sending an email to the [channel address](mailto:proofs-and-programs-2025.cfda7aa3ebaafd84b15154b5266978db.show-sender@streams.zulipchat.com).
+As with Lean we will use a [Zulip server](https://automathind.zulipchat.com/login/) for discussions. You can  also post on the stream by sending an email to the [channel address](mailto:proofs-and-programs-2027.d55681c396530de123b7d4dd5e1dc072.show-sender@streams.zulipchat.com).
 
 #### References
 

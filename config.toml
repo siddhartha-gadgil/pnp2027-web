@@ -6,6 +6,6 @@ buildFuture = "true"
 [params]
     code = "MA 208"
     course = "Proofs and Programs"
-    term = "January 2025"
+    term = "January 2027"
 [markup.goldmark.renderer]
 unsafe= true

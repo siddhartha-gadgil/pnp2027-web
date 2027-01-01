@@ -4,7 +4,7 @@
 * __E-mail:__ _siddhartha.gadgil@gmail.com_
 * __Office:__ N-15, Department of Mathematics, IISc.
 * __Timing:__ Tuesday, Thursday 10:00  --- 11:30 am
-* __Venue:__ TBA, Department of Mathematics, IISc.
+* __Venue:__ LH-1 (for now), Department of Mathematics, IISc.
 * __First meeting:__ Friday, January 5, 2027.
 * __Microsoft Teams:__ Please join the Team "Proofs and Programs 2027" using the Team code `4qd7ym3`.
 
